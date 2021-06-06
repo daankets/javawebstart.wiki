@@ -1,1 +1,1 @@
-Welcome to the javawebstart wiki!
+* [FAQ](./faq)
